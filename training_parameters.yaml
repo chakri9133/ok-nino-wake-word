@@ -1,0 +1,77 @@
+batch_size: 256
+clip_duration_ms: 1500
+eval_step_interval: 500
+features:
+- features_dir: namaste/generated_augmented_features
+  penalty_weight: 2.0
+  sampling_weight: 8.0
+  truncation_strategy: truncate_start
+  truth: true
+  type: mmap
+- features_dir: negative_datasets/speech
+  penalty_weight: 2.5
+  sampling_weight: 10.0
+  truncation_strategy: random
+  truth: false
+  type: mmap
+- features_dir: negative_datasets/dinner_party
+  penalty_weight: 3.0
+  sampling_weight: 15.0
+  truncation_strategy: random
+  truth: false
+  type: mmap
+- features_dir: negative_datasets/no_speech
+  penalty_weight: 1.0
+  sampling_weight: 5.0
+  truncation_strategy: random
+  truth: false
+  type: mmap
+- features_dir: negative_datasets/dinner_party_eval
+  penalty_weight: 1.0
+  sampling_weight: 0.0
+  truncation_strategy: split
+  truth: false
+  type: mmap
+- features_dir: namaste/confusable_features
+  penalty_weight: 25.0
+  sampling_weight: 40.0
+  truncation_strategy: random
+  truth: false
+  type: mmap
+- features_dir: namaste/real_recording_features
+  penalty_weight: 2.0
+  sampling_weight: 8.0
+  truncation_strategy: truncate_start
+  truth: true
+  type: mmap
+freq_mask_count:
+- 1
+- 1
+freq_mask_max_size:
+- 3
+- 3
+learning_rates:
+- 0.001
+- 0.0001
+maximization_metric: recall_at_cutoff
+minimization_metric: wakeword_error
+negative_class_weight:
+- 50
+- 60
+operating_cutoff: 0.95
+positive_class_weight:
+- 2
+- 2
+recall_floor: 0.9
+target_minimization: 0.02
+time_mask_count:
+- 1
+- 1
+time_mask_max_size:
+- 5
+- 5
+train_dir: trained_models/namaste_v4_large_fp16
+training_steps:
+- 25000
+- 20000
+window_step_ms: 10

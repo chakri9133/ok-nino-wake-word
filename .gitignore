@@ -1,0 +1,87 @@
+# Secrets — never commit these
+.env
+.envrc
+*.env
+*token*.json
+*credential*
+*.key
+*.pem
+.elevenlabs.env
+
+# Generated outputs (large, regeneratable)
+dataset/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.opus
+*.aac
+*.aiff
+*.aif
+*.wma
+elevenlabs_samples/
+piper_samples/
+piper_voices/
+real_recordings/
+recordings/
+confusables/
+confusable_negatives/
+generated_samples/
+generated_samples_v*/
+generated_augmented_features/
+generated_augmented_features_v*/
+real_recording_features/
+confusable_features/
+negative_datasets/
+trained_models/
+mit_rirs/
+fma/
+fma_16k/
+audioset/
+audioset_16k/
+data_bundle.zip
+models/
+ok_nino_v*/piper_samples/
+ok_nino_v*/real_samples/
+namaste/real_samples/
+namaste/generated_samples/
+namaste/hard_negatives/
+namaste/generated_augmented_features/
+namaste/confusable_features/
+namaste/real_recording_features/
+preview_ok_nino/
+preview_ok_nino_v*/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.venv-wsl/
+venv/
+*.egg-info/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.cursor/
+.blackwell/
+
+# Notebook execution junk
+.ipynb_checkpoints/
+
+# Local audit/scratch
+*.bak
+*.bak.*
+_drive_token.json
+*.log
+*.err
+_*.log
+# BlackwellCoordinator
+.blackwell/checkpoints/
+.blackwell/logs/
+.blackwell/STOP
+.blackwell/*.tmp

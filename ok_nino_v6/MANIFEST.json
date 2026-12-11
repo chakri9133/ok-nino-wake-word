@@ -1,0 +1,57 @@
+{
+  "name": "ok_nino_v6",
+  "status": "dataset_ready_not_trained",
+  "positives": {
+    "piper_kept": 25715,
+    "piper_dropped_ok_neeno": 4285,
+    "piper_source": "/home/sirena-dgx2/Videos/microwakeword-trainer/generated_samples_v2",
+    "real": 2175,
+    "real_source": "/home/sirena-dgx2/Videos/microwakeword-trainer/ok_nino_v4/real_samples",
+    "total": 27890,
+    "training_dir": "/home/sirena-dgx2/Videos/microwakeword-trainer/generated_samples_v6",
+    "note": "Dropped every 7th v2 sample (variant ok neeno). Kept linked/plain/spaced."
+  },
+  "training_tweaks": {
+    "confusable_sampling_weight": 14.0,
+    "confusable_penalty_weight": 6.0,
+    "negative_class_weight": [
+      50,
+      60
+    ],
+    "target_minimization": 0.1,
+    "hard_neg_topup_target": 3000,
+    "hard_neg_labels": [
+      "ok_ni",
+      "ok_nina",
+      "ok_neelu",
+      "okay_nina",
+      "okay_neelu",
+      "nina",
+      "neelu",
+      "ok_nee",
+      "ok_nin",
+      "ok_no"
+    ]
+  },
+  "notes": [
+    "Do not start training until user confirms.",
+    "Before train: rm -rf confusable_features generated_augmented_features_v6",
+    "Train: --positives-dir generated_samples_v6 --output-name ok_nino_v6",
+    "On-device may stay at cutoff 0.40; prefer sliding_window_size 8-10."
+  ],
+  "hard_negatives": {
+    "topup_counts": {
+      "ok_ni": 3000,
+      "ok_nina": 3000,
+      "ok_neelu": 3000,
+      "okay_nina": 3000,
+      "okay_neelu": 3000,
+      "nina": 3000,
+      "neelu": 3000,
+      "ok_nee": 3000,
+      "ok_nin": 3000,
+      "ok_no": 3000
+    },
+    "confusable_total": 83000
+  }
+}

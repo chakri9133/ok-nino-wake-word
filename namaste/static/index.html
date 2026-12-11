@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Namaste — Sirena Technologies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="phone">
+    <header class="brand">
+      <svg class="eyes" viewBox="0 0 168 78" aria-hidden="true">
+        <g fill="#fff" stroke="#111" stroke-width="6">
+          <ellipse cx="58" cy="40" rx="36" ry="32"/>
+          <ellipse cx="110" cy="40" rx="36" ry="32"/>
+        </g>
+        <circle cx="64" cy="42" r="14" fill="#111"/>
+        <circle cx="116" cy="42" r="14" fill="#111"/>
+        <circle cx="69" cy="37" r="4.5" fill="#fff"/>
+        <circle cx="121" cy="37" r="4.5" fill="#fff"/>
+      </svg>
+      <p class="wordmark">Sirena</p>
+      <p class="tag">TECHNOLOGIES</p>
+    </header>
+
+    <main class="stage">
+      <p id="prompt" class="prompt">Tap on the mic and say the wake word</p>
+      <p class="wake">namaste</p>
+      <select id="source" aria-label="Microphone"></select>
+      <button id="mic" type="button" aria-pressed="false" aria-label="Start recording">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor" d="M12 14a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v5a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/>
+        </svg>
+      </button>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
